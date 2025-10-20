@@ -1,0 +1,13 @@
+print('meu primeiro programa')
+variavel1=int(input('informe o primeiro numero'))
+variavel2=int(input('informe o segundo numero'))
+variavel3=int(input('inorme o terceiro numero'))
+variavel4=int(input('inorme o quarto  numero'))
+soma=variavel1+variavel2+variavel3+variavel4
+menos=variavel1-variavel2-variavel3-variavel4
+dividir=variavel1/variavel2/variavel3/variavel4
+vezes=variavel1*variavel2*variavel3*variavel4
+print(f'a some é {soma}')
+print(f'a subtração é {menos}')
+print(f'a divisão é {dividir}')
+print(f'a multiplicação é {vezes}')
